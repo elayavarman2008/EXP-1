@@ -56,13 +56,15 @@ b.  KCL:
 Calculation:
 
 a.   KVL:
- <img width="1200" height="1600" alt="KVL Calculations" src="https://github.com/user-attachments/assets/34fa8322-7d53-4db5-8373-13873eb017b4" />
+ <img width="700" height="483" alt="Screenshot 2026-12-05 212709" src="https://github.com/user-attachments/assets/1c44b464-5a58-4f5a-87c1-c36de9027bfa" />
+
 
 
 
 b.  KCL:
 
-<img width="1200" height="1600" alt="KCL Calculations" src="https://github.com/user-attachments/assets/0062b38e-cb7a-4aab-b128-42b996ec31d6" />
+<img width="657" height="560" alt="Screenshot 2026-12-05 212758" src="https://github.com/user-attachments/assets/ec72a528-1d6d-4a8b-bb3f-991b25989c3b" />
+
 
 
 
@@ -70,12 +72,13 @@ Tabulation:
 
 a.   KVL:
  
-<img width="1600" height="618" alt="KVL Tabulation" src="https://github.com/user-attachments/assets/3ca48ca5-b1c0-42d1-a76d-b840c0fe0001" />
+<img width="705" height="315" alt="Screenshot 2026-12-05 212717" src="https://github.com/user-attachments/assets/aa75d680-9682-4f12-b484-deeece852861" />
+
 
 
 b.  KCL:
 
-<img width="1600" height="681" alt="KCL Tabulation" src="https://github.com/user-attachments/assets/206d78b7-3efb-4b12-ae75-521a3b7f19c5" />
+<img width="645" height="368" alt="Screenshot 2026-12-05 212804" src="https://github.com/user-attachments/assets/83fa833d-7b05-4881-b859-f8a3ed58bace" />
 
 
 
